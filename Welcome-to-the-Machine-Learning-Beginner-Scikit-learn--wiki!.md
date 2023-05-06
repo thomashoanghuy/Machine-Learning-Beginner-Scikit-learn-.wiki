@@ -1,0 +1,2 @@
+
+#Decision Tree model is essentially keep asking Yes/No question to split the dataset into smaller leaf, so that maybe the nth level of the segmented leaf, will have prices of houses with similar features.
